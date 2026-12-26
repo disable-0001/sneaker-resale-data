@@ -1,0 +1,5 @@
+scope,styles,median_premium_ratio,p25,p75,below_retail_pct,above_2x_pct,median_premium_ratio_vat16,below_retail_pct_vat16,monthly_sales_share_pct
+all styles with ask and clean USD retail,37059,1.0273,0.8275938461538461,1.358024705882353,46.8,8.1,1.1917,29.4,100.0
+styles with >= 1 StockX sale in 30 days,21105,0.9957,0.8045025,1.2888050000000002,50.5,6.1,1.155,32.9,100.0
+"top 1,000 styles by StockX monthly sales",1000,0.9309,0.7564725,1.2022054545454546,57.8,4.5,1.0798,41.8,71.3
+top 100 styles by StockX monthly sales,100,0.9055,0.7766711627906976,1.082055172413793,60.0,3.0,1.0504,46.0,35.9
