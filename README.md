@@ -52,13 +52,15 @@ The premium is the ask divided by the retail price. At 1.00 the ask equals retai
 | Saucony | 408 | 1.20 | 1.39 | 16.9% |
 | Birkenstock | 350 | 1.03 | 1.20 | 19.1% |
 
+![StockX EU asks for the same sneakers since November 2024: all footwear 67.8, released 2023 or earlier 84.1, released 2024 78.8, released 2025 and 2026 51.7.](charts/chart-ask-index.png)
+
 | File | Rows | Content |
 |---|---:|---|
 | [overall.csv](resale-premium/overall.csv) | 4 | Ask over retail for all styles, styles with a sale in 30 days, the top 1,000 and the top 100 |
 | [by_brand.csv](resale-premium/by_brand.csv) | 35 | The same per brand, 30 styles or more |
 | [by_model_top_bottom.csv](resale-premium/by_model_top_bottom.csv) | 20 | The ten highest and the ten lowest model families |
 | [by_release_year.csv](resale-premium/by_release_year.csv) | 16 | The same per release year |
-| [monthly_ask_index.csv](resale-premium/monthly_ask_index.csv) | 464 | Monthly ask index, November 2024 = 100, per brand and release cohort |
+| [monthly_ask_index.csv](resale-premium/monthly_ask_index.csv) | 464 | Monthly ask index, November 2024 = 100, per brand and release cohort (2025 and 2026 releases: December 2024 = 100) |
 | [brand_share_of_sales.csv](resale-premium/brand_share_of_sales.csv) | 63 | Brand share of recorded resale sales, 2022 to 2025 |
 
 Study and method: https://barcodes.gg/research/sneaker-resale-premium-2026
@@ -95,6 +97,8 @@ The 200 best-selling styles on StockX in Europe. 1.00 is the median ask over the
 | 51.5 | 77 | 1.71 | 74% |
 | 52.5 | 78 | 1.49 | 77% |
 
+![Ask per EU size over the median size of the same style: EU 44 0.95, EU 49.5 1.35, EU 50.5 1.69, EU 51.5 1.71.](charts/chart-size-curve.png)
+
 | File | Rows | Content |
 |---|---:|---|
 | [by_size.csv](size-premium/by_size.csv) | 187 | Ask per EU size over the median size of the same style, and the bid-ask spread |
@@ -118,6 +122,8 @@ Median US retail price of the styles that a model family released in a year. "n/
 | adidas Gazelle | $110 | $100 | $100 | $142.5 | $110 | $110 | $120 | $130 |
 | adidas Superstar | $100 | $94 | $90 | $100 | $110 | $100 | $100 | $120 |
 | Converse Chuck 70 | $87.5 | $95 | $90 | $90 | $100 | $100 | $100 | $125 |
+
+![Median US retail price by release year for six model families, 2019 to 2026.](charts/chart-retail-by-model.png)
 
 | File | Rows | Content |
 |---|---:|---|
