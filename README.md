@@ -8,6 +8,8 @@ Open tables on the sneaker resale market: what StockX sellers in Europe ask agai
 - EU 42 to 44.5 is the cheapest size run. EU 50.5 and 51.5 ask about 70% more than the median size of the same shoe.
 - The median retail price of a Nike Pegasus went from $130 for 2020 releases to $165 for 2026 releases.
 
+**Pick a brand and a size:** [Do these sneakers resell above retail?](https://disable-0001.github.io/sneaker-resale-data/) Also in [Deutsch](https://disable-0001.github.io/sneaker-resale-data/de/), [Français](https://disable-0001.github.io/sneaker-resale-data/fr/) and [Español](https://disable-0001.github.io/sneaker-resale-data/es/).
+
 The studies use data as of 27 October 2026. The catalogue is the edition of 2 December 2026.
 
 ## Use the data
